@@ -106,6 +106,10 @@ def main():
             import pytest
 
             rc = pytest.main(["-q", "-s", "--tb=short", "tests/ingestion", "--junitxml=evidence/tests.xml"])
+            # JUnit includes the Windows computer name by default.
+            xml = OUT / "tests.xml"
+            if xml.exists():
+                xml.write_bytes(re.sub(rb' hostname="[^"]*"', b"", xml.read_bytes()))
             if rc:
                 return int(rc)
             with tempfile.TemporaryDirectory(dir=".") as temp:

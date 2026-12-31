@@ -1,0 +1,4 @@
+# Keep byte-for-byte checksums stable on Windows and Unix checkouts.
+* -text
+*.png binary
+*.pdf binary
