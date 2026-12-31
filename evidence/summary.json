@@ -1,0 +1,17 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "external_python": [],
+  "external_browser": [],
+  "page_errors": [],
+  "clicks": 23,
+  "mixed_rtl_checks": 2,
+  "passed": true,
+  "chrome": "159.0.8154.113",
+  "initial_available_mib": 2628.7109375,
+  "minimum_available_mib": 2020.609375,
+  "peak_tree_rss_mib": 862.91015625,
+  "memory_samples": 343,
+  "budget_mib": 1024.0,
+  "preflight_allowance_mib": 1604.59375,
+  "screenshots": 6
+}

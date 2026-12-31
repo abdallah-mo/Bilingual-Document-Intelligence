@@ -1,0 +1,14 @@
+{
+  "DEV-001": [
+    ["Application policy", "Scope: public applications", "Reference: A-17", "سياسة الطلبات"],
+    ["Submission dates", "A-17 Deadline: 2026-09-30", "A-17 Fee: 500 EGP", "رسوم الطلب: ٥٠٠"]
+  ],
+  "DEV-002": [
+    ["سياسة التسجيل", "رقم الطلب: B-42", "Registration policy"],
+    ["شروط التسجيل", "الموعد النهائي: ٢٠٢٦-١١-٢٥", "الرسوم: ٧٥٠", "Registration code: B-42"]
+  ],
+  "DEV-003": [
+    ["Policy updates", "رقم الطلب: C-08", "C-08 Deadline: 2026-05-01", "C-80 Deadline: 2026-04-30"],
+    ["Changes and corrections", "C-08 Deadline: 2026-05-03", "لا توجد رسوم", "Reference: C-08"]
+  ]
+}

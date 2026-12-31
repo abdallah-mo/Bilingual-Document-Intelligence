@@ -1,0 +1,18 @@
+...empty Invalid file size
+corrupt Unable to validate digital PDF
+truncated Invalid PDF
+too large Invalid file size
+encrypted Unable to validate digital PDF
+too many Encrypted PDF or invalid page count
+blank last page Empty or overly dense page
+mixed last page Unsupported graphics or visibility settings
+hidden Unsupported graphics or visibility settings
+overlap Ambiguous line geometry
+white text Unsupported or low-contrast text
+rotated Invalid glyph geometry
+two columns Overlapping glyphs or multiple columns
+ambiguous Ambiguous mixed-direction line
+.......
+10 passed in 12.69s
+Closing server running on port: 7863
+{'python': '3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]', 'external_python': [], 'external_browser': [], 'page_errors': [], 'clicks': 23, 'mixed_rtl_checks': 2, 'passed': True, 'chrome': '159.0.8154.113'}
